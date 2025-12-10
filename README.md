@@ -1,6 +1,10 @@
 # signalk-rpi-uptime
 Signal K Node Server Plugin for Raspberry PI Uptime reporting
 
+## 🚀 Integrare Ollama pentru Cursor AI
+
+Acest proiect include și un server proxy pentru integrarea Cursor AI cu modele Ollama locale. Vezi [OLLAMA_SETUP.md](./OLLAMA_SETUP.md) pentru instrucțiuni detaliate de configurare.
+
 
 Changelog:
 
